@@ -1,1 +1,1 @@
-# H-th-ng-ASR-h-tr-kh-m-v-ch-a-b-nh-m-y-ay-t-i-b-nh-vi-n-Da-li-u-Trung-ng
+# He thong ASR ho tro kham va chua benh may day tai benh vien Da lieu Trung uong
